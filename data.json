@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T04:33:38.948Z",
+  "generatedAt": "2026-12-06T14:46:57.939Z",
   "appName": "BHARAT 2047 · Mission Control",
   "sourceStatus": {
-    "updatedAt": "2026-12-06T04:33:38.948Z",
+    "updatedAt": "2026-12-06T14:46:57.939Z",
     "staleCount": 0,
     "dataCount": 53
   },
@@ -5333,7 +5333,7 @@
     }
   ],
   "weekOnWeek": {
-    "referenceCapturedAt": "2026-11-29T01:48:11.081Z",
+    "referenceCapturedAt": "2026-11-30T01:44:30.657Z",
     "gdpDeltaT": 0,
     "missionScoreDelta": 0
   }
