@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T11:59:18.931Z",
+  "generatedAt": "2026-12-17T21:34:43.033Z",
   "appName": "BHARAT 2047 · Mission Control",
   "sourceStatus": {
-    "updatedAt": "2026-12-17T11:59:18.932Z",
+    "updatedAt": "2026-12-17T21:34:43.034Z",
     "staleCount": 0,
     "dataCount": 53
   },
@@ -17,7 +17,7 @@
     "yearsVs2047": -9,
     "status": "behind",
     "deadlineIso": "2047-01-01T00:00:00+05:30",
-    "daysToDeadline": 7320,
+    "daysToDeadline": 7319,
     "missionScore": 54.10924234866752,
     "realGrowth": 7.8,
     "inflation": 2,
@@ -2580,7 +2580,7 @@
       "symbol": "CURRENCY:USDINR",
       "company": "USD / INR",
       "kind": "currency",
-      "price": 92.29505,
+      "price": 92.34085,
       "changePct": null,
       "marketCap": null,
       "freshness": "Live · GOOGLEFINANCE",
@@ -2622,7 +2622,7 @@
       "kind": "company",
       "price": 877.5,
       "changePct": -0.17,
-      "marketCap": 618488062417130.1,
+      "marketCap": 13722732262075.393,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2642,7 +2642,7 @@
       "kind": "company",
       "price": 1659.5,
       "changePct": 1.6,
-      "marketCap": 1091612850967537.5,
+      "marketCap": 11996306960617.365,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2662,7 +2662,7 @@
       "kind": "company",
       "price": 1095.2,
       "changePct": -2.89,
-      "marketCap": 419905924964521.6,
+      "marketCap": 4600684748176.816,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -5405,7 +5405,7 @@
     }
   ],
   "weekOnWeek": {
-    "referenceCapturedAt": "2026-12-10T01:44:57.044Z",
+    "referenceCapturedAt": "2026-12-11T01:47:25.893Z",
     "gdpDeltaT": 0,
     "missionScoreDelta": 0
   }
