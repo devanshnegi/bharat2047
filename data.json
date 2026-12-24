@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T00:58:48.065Z",
+  "generatedAt": "2026-12-24T09:34:48.059Z",
   "appName": "BHARAT 2047 · Mission Control",
   "sourceStatus": {
-    "updatedAt": "2026-12-24T00:58:48.066Z",
+    "updatedAt": "2026-12-24T09:34:48.059Z",
     "staleCount": 0,
     "dataCount": 53
   },
@@ -2638,7 +2638,7 @@
       "symbol": "CURRENCY:USDINR",
       "company": "USD / INR",
       "kind": "currency",
-      "price": 92.84585000000001,
+      "price": 92.99780000000001,
       "changePct": null,
       "marketCap": null,
       "freshness": "Live · GOOGLEFINANCE",
@@ -2648,8 +2648,8 @@
       "symbol": "INDEXNSE:NIFTY_50",
       "company": "Nifty 50",
       "kind": "index",
-      "price": 25526,
-      "changePct": 0.24,
+      "price": 25271.5,
+      "changePct": -1,
       "marketCap": null,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
@@ -2658,8 +2658,8 @@
       "symbol": "INDEXBOM:SENSEX",
       "company": "Sensex",
       "kind": "index",
-      "price": 82965.33,
-      "changePct": 0.16,
+      "price": 82182.68,
+      "changePct": -0.94,
       "marketCap": null,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
@@ -2668,9 +2668,9 @@
       "symbol": "NSE:RELIANCE",
       "company": "Reliance Industries",
       "kind": "company",
-      "price": 1235,
-      "changePct": 0,
-      "marketCap": 16692915192287,
+      "price": 1228.1,
+      "changePct": -0.56,
+      "marketCap": 16611192850000,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2678,9 +2678,9 @@
       "symbol": "NSE:HDFCBANK",
       "company": "HDFC Bank",
       "kind": "company",
-      "price": 865,
-      "changePct": 0.03,
-      "marketCap": 13397453011994.035,
+      "price": 860.15,
+      "changePct": -0.56,
+      "marketCap": 1234772635732228.2,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2688,9 +2688,9 @@
       "symbol": "NSE:TCS",
       "company": "TCS",
       "kind": "company",
-      "price": 2500,
-      "changePct": -1.3,
-      "marketCap": 9024843268000,
+      "price": 2472.6,
+      "changePct": -1.1,
+      "marketCap": 8946082269528,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2698,9 +2698,9 @@
       "symbol": "NSE:ICICIBANK",
       "company": "ICICI Bank",
       "kind": "company",
-      "price": 1632.1,
-      "changePct": 0.75,
-      "marketCap": 11707919200590.084,
+      "price": 1630.9,
+      "changePct": -0.07,
+      "marketCap": 1081857699999387.6,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2708,9 +2708,9 @@
       "symbol": "NSE:BHARTIARTL",
       "company": "Bharti Airtel",
       "kind": "company",
-      "price": 1990,
-      "changePct": 0,
-      "marketCap": 11902769164692,
+      "price": 1934.6,
+      "changePct": -2.78,
+      "marketCap": 11594473585865,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2718,9 +2718,9 @@
       "symbol": "NSE:INFY",
       "company": "Infosys",
       "kind": "company",
-      "price": 1106,
-      "changePct": -1.08,
-      "marketCap": 4499746235948.716,
+      "price": 1083.4,
+      "changePct": -2.04,
+      "marketCap": 417726660881137.44,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2728,9 +2728,9 @@
       "symbol": "NSE:SBIN",
       "company": "State Bank of India",
       "kind": "company",
-      "price": 1091.8,
-      "changePct": 0.52,
-      "marketCap": 10070603147000,
+      "price": 1093.4,
+      "changePct": 0.15,
+      "marketCap": 10092920863160,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2738,9 +2738,9 @@
       "symbol": "NSE:ITC",
       "company": "ITC",
       "kind": "company",
-      "price": 303.9,
-      "changePct": 0.66,
-      "marketCap": 3800033921617,
+      "price": 295.85,
+      "changePct": -2.65,
+      "marketCap": 3703046391617,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2748,9 +2748,9 @@
       "symbol": "NSE:LT",
       "company": "Larsen & Toubro",
       "kind": "company",
-      "price": 4285.4,
-      "changePct": 0.62,
-      "marketCap": 5881371132000,
+      "price": 4232.4,
+      "changePct": -1.24,
+      "marketCap": 5818321929111,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2758,9 +2758,9 @@
       "symbol": "NSE:HINDUNILVR",
       "company": "Hindustan Unilever",
       "kind": "company",
-      "price": 2189,
-      "changePct": 1.7,
-      "marketCap": 5119819380000,
+      "price": 2121.1,
+      "changePct": -3.1,
+      "marketCap": 4983717699552,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     }
@@ -5463,8 +5463,8 @@
     }
   ],
   "weekOnWeek": {
-    "referenceCapturedAt": "2026-12-16T01:45:04.379Z",
+    "referenceCapturedAt": "2026-12-18T01:47:09.232Z",
     "gdpDeltaT": 0,
-    "missionScoreDelta": 0.4149014816592498
+    "missionScoreDelta": -0.006565669121030737
   }
 }
