@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T09:11:36.341Z",
+  "generatedAt": "2026-12-26T17:01:53.486Z",
   "appName": "BHARAT 2047 · Mission Control",
   "sourceStatus": {
-    "updatedAt": "2026-12-26T09:11:36.342Z",
+    "updatedAt": "2026-12-26T17:01:53.487Z",
     "staleCount": 0,
     "dataCount": 53
   },
@@ -2694,7 +2694,7 @@
       "kind": "company",
       "price": 859.8,
       "changePct": -0.6,
-      "marketCap": 13274066917860.002,
+      "marketCap": 13275404089620.002,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -5477,7 +5477,7 @@
     }
   ],
   "weekOnWeek": {
-    "referenceCapturedAt": "2026-12-19T01:45:31.146Z",
+    "referenceCapturedAt": "2026-12-20T01:44:49.554Z",
     "gdpDeltaT": 0,
     "missionScoreDelta": 0
   }
