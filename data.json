@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T20:18:16.738Z",
+  "generatedAt": "2026-12-26T09:11:36.341Z",
   "appName": "BHARAT 2047 · Mission Control",
   "sourceStatus": {
-    "updatedAt": "2026-12-25T20:18:16.745Z",
+    "updatedAt": "2026-12-26T09:11:36.342Z",
     "staleCount": 0,
     "dataCount": 53
   },
@@ -1918,17 +1918,10 @@
       "period": "Nov 2026",
       "yoy": "+27.2%",
       "yoyValue": 27.2,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEwwbEEyVExhTmVlV1gtQ1hxNlVJM3BqTTlpU1djMW1CUmYzcEhFMDlza0JVQ1RHSE9Xd25hX2lVYTRJck1Jd01tcFNuVDJfcFlsbnhiazZKdGlXZm1GTkdlbFpFQ0dJTDRTamVwaEJRem9KYV81YVluaUdjaEdGQ2x2TFRucDdpcURNNE5scHhGSjVDR3VFaWxRYkE3LTJDWmtQVHdXVFpWZUJKRlFjck5ieC1LbGVtQ1pKdXZ6MlBWeXhHaGxLdVJ0bDZxeXZ4SzJoaQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYWdlTFdJdnhGdDN2OTRTcTlrd05vQS1ON1JvdWFwSGxZSkpkd1NDQVpQTm1ubnZzZ2g1S1JOX2pUU202MzJlY3ljdld5d1BZTmdYNHFjWkRPVUJiRWpPT2lZRVJfMEJZVzZjRnlmTVV3RTNwR1dpSHlHQzJzUGRncGthRlAxSEN5b25SOHB2NDIzWGRpdDRvR1VaazlNdFRreEoxQXBJUTJUNzBEVzlSaXpqX2UyLU90Y19Dc20xcWszS2szV2xMNA?oc=5",
       "freshness": "Auto-extracted · verify",
       "mode": "auto-extracted · verify",
       "history": [
-        {
-          "date": "2026-12-12T01:43:58.519Z",
-          "period": "Nov 2026",
-          "value": 2.16,
-          "yoy": "+27.0%",
-          "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQjNqNmRFY2R5Q09oN21xRklxMWdHdFZWYkNoWkdubzcxbE5LMDVVYVJJZm1UcDU0d2hHelBQcm1vTWNZNzVHaE91VjJ0UWY0MC16X3FDR3RJU3ZUaEU2Y0NqY1BEY19IODhwRnBaUWRWRUF3QjFoaS1IWHlTTnU0NWlfVUM0cHVhVFN4b0gwMGRuREp5YW5CRldJY2dvaFo2REM3aE85aUZSb2c0dVFrU2N4Z1dZc1VRRXRQYW1QXzA2d0pjajVhT2pRcklCQkhwTzZSeWFpeG9GWW40ZGpQLWl2dDBockJhOWlPMW9sYmNhLUNSa0N6RUpLcFBQSDNDRHhSdm9lVFpSYWl2TkQybUJmbmtjV1REb0NN0gGgAkFVX3lxTE5OM3ZSY0RJSERIX1d6V29PczVNd3dCVFVoWTBnd0dTOXhuR0VOczFQdVVfMlVCOVRnVDVCRWZKcFZ5aldDZmpjN3RFVThzZVhjU3lzX00tLThlTWd3ZEhNcFBGUXBOSTZoSDc1aFZMYVF0WDU1c2JMZGpZbmpNR3FGRmFDNVFEU183SDA5NmI2dUxoSXhEcFk3T3RENjAwNmFlZm5EZUZfM0xWdFU1ckJxQ1AyYTFJblZZMHdnbUhUd2x4R0RtU2pqVTFqQjlEUF82R3Z1eG9mWWJwOHU5LW1EdzNFWnZlTFNFWGJhY3hoTnRvNU13WTVMdk81M1oxdGRVSlFuSjNvSXdtODdSV1lfM1JXM29JVnc3ZTU1WEF1TA?oc=5"
-        },
         {
           "date": "2026-12-13T01:44:53.352Z",
           "period": "Nov 2026",
@@ -2005,6 +1998,13 @@
           "value": 2.16,
           "yoy": "+27.2%",
           "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEwwbEEyVExhTmVlV1gtQ1hxNlVJM3BqTTlpU1djMW1CUmYzcEhFMDlza0JVQ1RHSE9Xd25hX2lVYTRJck1Jd01tcFNuVDJfcFlsbnhiazZKdGlXZm1GTkdlbFpFQ0dJTDRTamVwaEJRem9KYV81YVluaUdjaEdGQ2x2TFRucDdpcURNNE5scHhGSjVDR3VFaWxRYkE3LTJDWmtQVHdXVFpWZUJKRlFjck5ieC1LbGVtQ1pKdXZ6MlBWeXhHaGxLdVJ0bDZxeXZ4SzJoaQ?oc=5"
+        },
+        {
+          "date": "2026-12-26T01:43:56.649Z",
+          "period": "Nov 2026",
+          "value": 2.16,
+          "yoy": "+27.2%",
+          "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYWdlTFdJdnhGdDN2OTRTcTlrd05vQS1ON1JvdWFwSGxZSkpkd1NDQVpQTm1ubnZzZ2g1S1JOX2pUU202MzJlY3ljdld5d1BZTmdYNHFjWkRPVUJiRWpPT2lZRVJfMEJZVzZjRnlmTVV3RTNwR1dpSHlHQzJzUGRncGthRlAxSEN5b25SOHB2NDIzWGRpdDRvR1VaazlNdFRreEoxQXBJUTJUNzBEVzlSaXpqX2UyLU90Y19Dc20xcWszS2szV2xMNA?oc=5"
         }
       ],
       "note": "Gemini (gemini-flash-lite-latest) extracted from news RSS items; confidence: high. Verify source link."
@@ -2020,13 +2020,6 @@
       "freshness": "Auto-extracted · verify",
       "mode": "auto-extracted · verify",
       "history": [
-        {
-          "date": "2026-12-12T01:43:58.519Z",
-          "period": "Oct 2026",
-          "value": 89.99,
-          "yoy": "+29.9%",
-          "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORlQ4eEFNUWktZ1RzLUYyY2RiXzVpT2hkZ1ZRNjhzVGk1Tl91c1Z3Y3ZHekxDZWJLSU9fcW56TTNTNVNBWGpCS2V0VUxJVXFXM0hLQ3dkUlgyLTdVVUYyWnZqZmp1SHlXdlBPTWlCUk9CZkRsX2NjaXZlTnZEaFlvNnRIWXlUblZKYUxSdE1iczQ3bGtzbkNzQ3p3SkM1S3Z1Z19XZWh6T0RQMWxlNTYyb25tU2d6dGtOX1I0Q1RuNzZBdGxJZGlTTzlYcTU4RmtBbXI5eGpUT1VPTHBOS0gtVjZoRjdQcGo3TTNvMXIxUWhuc0t2azl6RklSRFjSAYICQVVfeXFMTlJfRUlLYUtraVVyN1JoWnM2dUFYbG0yQURaVDBGdTN2eml2Q1JWNUtfSWEzNWpYVUJYTnY1YTh6RzVBOGk1VExVLUJqOU41Yjg4ZHl6UE84X0N3c1NMQ1lJWDJNZzBOOE85MlYwZFFIOVllcTFQcEo3N05yamx1Smd5dnctY3RGQnE5TjZRRnBIQllKOWphd3lmd3c5dDlyNTUwcXBodVpFYkUwZmtfbElJb01zcXRNdHVQcW9taDk3MjhNUGpGNGFGV0RWcHJNN3pWQVFhRV9mdHJGQklRVy1ETFRENUk3T2d0RWx4WDRkdV9fOW9NMVBUQTdQWUZzYmRB?oc=5"
-        },
         {
           "date": "2026-12-13T01:44:53.352Z",
           "period": "Oct 2026",
@@ -2103,6 +2096,13 @@
           "value": 89.99,
           "yoy": null,
           "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVVNieGhLZW14czRNQWdDdXhXZlZFR1ZtZEN0WjE2UzVHc0RoaE0xaktwcGhBOXRGZ254M1Y4MWN4ZlVwcjBTdV9qREF6RHROVjhOTG5fZDNtR1VHRC1wbXhISWJGeWZvb296YUs2NHJTT2pobDJrTjFGVkZxaS1NMF9ERmFQb2F5VTR3R2dLbF81SWlTdnBJSDhWN1haUk0tZ1pucFZtcmZ2cW1QaW84d0EzbVplUTBrU0MxR200dGVzVE9PVjhGd19GLU5xY2liZlRXeU5ZajN0eDI4cGhMTlN4dkRYSzl4M1BNNUY2LXZBMC1tUGd1VC1ReTYzT2NLVVdnYWVyMlEteHl10gGSAkFVX3lxTFBDamFEZjlHQ1M1U3VCWjRoYllkX0JOQXFWdnZxT1k3N2J3V2x5QVJ1a1RUaXRwSkc1MEs5emtTZTgyMWh3dlhVbFE5eV9fejZQWHB4aFdYanZuZG5HUFBrTktsdWdNZ2VDS1RkOXZDQVk1TmlFNkJ5MDIzaGlYX3ZMRThwM0NhSnZqVXoyOWkzeng5Mk1YYUxZNGxLcVAxR1VpaGpRVnRVZWdQOXB0cDRUcGs2dXFoM0YwVFl2M0xoMEFNM2hUS1FwUU1ReHpYdW12ZFFub0hVTnc5NngxMWtYYmY4Snh0d2dwZFZoM2dWVm1lZ0tkYmFhM24xWnVsLTVyZlFqZUEyQ1BTeVlKZl9qOHc?oc=5"
+        },
+        {
+          "date": "2026-12-26T01:43:56.649Z",
+          "period": "Oct 2026",
+          "value": 89.99,
+          "yoy": null,
+          "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVVNieGhLZW14czRNQWdDdXhXZlZFR1ZtZEN0WjE2UzVHc0RoaE0xaktwcGhBOXRGZ254M1Y4MWN4ZlVwcjBTdV9qREF6RHROVjhOTG5fZDNtR1VHRC1wbXhISWJGeWZvb296YUs2NHJTT2pobDJrTjFGVkZxaS1NMF9ERmFQb2F5VTR3R2dLbF81SWlTdnBJSDhWN1haUk0tZ1pucFZtcmZ2cW1QaW84d0EzbVplUTBrU0MxR200dGVzVE9PVjhGd19GLU5xY2liZlRXeU5ZajN0eDI4cGhMTlN4dkRYSzl4M1BNNUY2LXZBMC1tUGd1VC1ReTYzT2NLVVdnYWVyMlEteHl10gGSAkFVX3lxTFBDamFEZjlHQ1M1U3VCWjRoYllkX0JOQXFWdnZxT1k3N2J3V2x5QVJ1a1RUaXRwSkc1MEs5emtTZTgyMWh3dlhVbFE5eV9fejZQWHB4aFdYanZuZG5HUFBrTktsdWdNZ2VDS1RkOXZDQVk1TmlFNkJ5MDIzaGlYX3ZMRThwM0NhSnZqVXoyOWkzeng5Mk1YYUxZNGxLcVAxR1VpaGpRVnRVZWdQOXB0cDRUcGs2dXFoM0YwVFl2M0xoMEFNM2hUS1FwUU1ReHpYdW12ZFFub0hVTnc5NngxMWtYYmY4Snh0d2dwZFZoM2dWVm1lZ0tkYmFhM24xWnVsLTVyZlFqZUEyQ1BTeVlKZl9qOHc?oc=5"
         }
       ],
       "note": "Gemini (gemini-flash-lite-latest) extracted from news RSS items; confidence: high. Verify source link."
@@ -2118,13 +2118,6 @@
       "freshness": "Auto-extracted · verify",
       "mode": "auto-extracted · verify",
       "history": [
-        {
-          "date": "2026-12-06T01:44:58.834Z",
-          "period": "Oct 2026",
-          "value": 13.2,
-          "yoy": "+13.2%",
-          "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYURvcVhLY0NDNjg5Ymh0c2dyUW9UazNNUnZuNjZEMVVHWnVzQ0VUUWVKUTlhcTJWWkdRQjRFSlh6Nkh6cE1wU2NmR3ByYktpWFNSTGVZLVROSGI2eWQ0dkR6dHduRllweHpaWnZLVEtYdUVDVHVvQWRsX3NMN2daN2JlaWRDTTViS1UzWVVsZDJZMVRwZlFXSEwyR2RqTG1LaEJadE1UWDB3WlFRSmJxMThuVXRYcnNXZWZyODJfR1F0TW9OeGUydkgxYXRKaUdtbEljaTRHS2kxRjdSeVVoZklB?oc=5"
-        },
         {
           "date": "2026-12-07T01:45:44.091Z",
           "period": "Nov 2026",
@@ -2197,6 +2190,13 @@
         },
         {
           "date": "2026-12-25T01:43:52.022Z",
+          "period": "Oct 2026",
+          "value": 13.2,
+          "yoy": null,
+          "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM0l5MVcxV2pOblhUS05TeFU0Z2gtbDlpZjdFb29DYm9qREw5bDBGSHpBbS1rcFNnWHI3cTBqWFQ5bFg2NldBRExPd1pudVVRNnRwbDAtQXhaMTAtYWtlY0R4cm83ZUQ4V081YXFtZ3dPNTFUbktsMDN5Nk5ISjIwaWpIQU9QNDlXcno1a2twTnprNG0tT1h4dV9Qb3FJUFVVTk5LRFJzT1prejlVOUR2bTZJcFpfME54VC15SDNFeGJRaDVfX1VRZExiaDZDLWFxUVpuOUY4SUZHb1FteHM4VTVwdGtUWnhDeXJBR0NXZE9iU0pVUDhCTEYxa9IBgAJBVV95cUxQd3NHNEp6TmlXVEJsR2I5U2lSa3UzVV9Fc3VNMFdxLXFMMHQ2NHl6Tm1tb25pUnN6dHJZUmFsUFpUSDdNUGJTeWJlS0FsYVo4d0UtUWpiV0xSVGQzZ0w0QjlqTHZRWmhlTGVyRVFOdFdnNG5EQkJoM3JlVEl4T1ZqVGV0SG40WDlqejRZUEFRd3o5VUJCcV8wOVRwVUVUSGFEelZaRHlwN2ZtQ2I4UTVBNFVtcWdnRWMtUnpyVWNNcXBsS0MycXpCNFVqNmtZekRHMHBIb05oTTQ0RDI4OXVUWUxHaFlqX3Awc1d5ZW5KR0hQYWN0Y25lcnNiVnc0MjFC?oc=5"
+        },
+        {
+          "date": "2026-12-26T01:43:56.649Z",
           "period": "Oct 2026",
           "value": 13.2,
           "yoy": null,
@@ -2289,6 +2289,13 @@
           "value": 6.17,
           "yoy": null,
           "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHE0X0Rsa3g3WWFjRW5iZExNRGxwQkwxWlViUGxBYnd1cjdSeHJZY0hXaUwzVUhYTUpzUGlMVThqWGRGUTdRdDVMXzgzZ3NDLVdfMFZOc0NrZmstbFY3MmF5TS13aHd2UnFoNm1sYjQzOG5xaEQzSXJkeDZDTzUwek9ISXRPQVdWZmFXdk1vSXZhTkFVbTRhdlA4MUw5WEptYUpFWE93LVBhQXJqaGJzTU0tYjRZdTc3X0lNaklrWFpMejA0cTV4MXZWc0RDaFdYdnpYODB0dEJocWM30gHiAUFVX3lxTE0yX1ZJSUhnUjRjdEh4R2pfOWpTS0ZfOXpEd2lKSUZ2Z3J0VUFIVjhhRXR0X0RMbDRQSmlCRExMOTZhSTRPUHRCLTBDcWxDbjRMcmtpVERhQmkzZ0RJa0gxLWJSN0I3TjcycWtmYWFqWWJMYVd6ZnU3Tl9mOF90bC1BQ1FmbkZwZzBYN3prdzhqZU1ZWlo0R29jOHFwUGc2YmlkRFhEYVY0STYyZ2pLUXNIRG1lVlpocFRCNEJPNHlSUkNUSUx4R2xpeTlWbXd2NkctakVrdi1MVHFiUVgzWXExU1E?oc=5"
+        },
+        {
+          "date": "2026-12-26T01:43:56.649Z",
+          "period": "Nov 2026",
+          "value": 6.17,
+          "yoy": null,
+          "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHE0X0Rsa3g3WWFjRW5iZExNRGxwQkwxWlViUGxBYnd1cjdSeHJZY0hXaUwzVUhYTUpzUGlMVThqWGRGUTdRdDVMXzgzZ3NDLVdfMFZOc0NrZmstbFY3MmF5TS13aHd2UnFoNm1sYjQzOG5xaEQzSXJkeDZDTzUwek9ISXRPQVdWZmFXdk1vSXZhTkFVbTRhdlA4MUw5WEptYUpFWE93LVBhQXJqaGJzTU0tYjRZdTc3X0lNaklrWFpMejA0cTV4MXZWc0RDaFdYdnpYODB0dEJocWM30gHiAUFVX3lxTE0yX1ZJSUhnUjRjdEh4R2pfOWpTS0ZfOXpEd2lKSUZ2Z3J0VUFIVjhhRXR0X0RMbDRQSmlCRExMOTZhSTRPUHRCLTBDcWxDbjRMcmtpVERhQmkzZ0RJa0gxLWJSN0I3TjcycWtmYWFqWWJMYVd6ZnU3Tl9mOF90bC1BQ1FmbkZwZzBYN3prdzhqZU1ZWlo0R29jOHFwUGc2YmlkRFhEYVY0STYyZ2pLUXNIRG1lVlpocFRCNEJPNHlSUkNUSUx4R2xpeTlWbXd2NkctakVrdi1MVHFiUVgzWXExU1E?oc=5"
         }
       ],
       "note": "Gemini (gemini-flash-lite-latest) extracted from news RSS items; confidence: high. Verify source link."
@@ -2330,13 +2337,6 @@
       "freshness": "Auto-extracted · verify",
       "mode": "auto-extracted · verify",
       "history": [
-        {
-          "date": "2026-12-11T01:44:18.896Z",
-          "period": "Nov 2026",
-          "value": 55.7,
-          "yoy": null,
-          "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYm5yb0Fwc3c5T0FwTHd1OTNQREowdGFSdXBxdUFDeTcyemtIYmJNY0lfaFE5Ry1YVDI0TERPVUJEdGRHNHQ5RDV2bFFYUUxUM0Iza0RBa29BejVkTGM0aGFXM2d2TWNERkZLcHpxaC1kMWk0YWlCeWl2NEhjRkxnYmItUjNWZ0FxQUFzbzc1dFJSOFQ3bEZsdDJ2LXozTklGYWV3MmZjMG43cU9Gd1gtb0g1cU5IUQ?oc=5"
-        },
         {
           "date": "2026-12-12T01:43:58.519Z",
           "period": "Nov 2026",
@@ -2413,28 +2413,28 @@
           "value": 55.7,
           "yoy": null,
           "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEwyUXZBbGZXUHI4Q24wdGdIeVlFYVB6Q2lNQjAzTlVkUjVQdmdJMHctVl9MTWJSZWtxZEdkeFE5c0NldmZWcmxhM2w5RkFNWHllZ1dqb1dhTTFBU1hGU2dLZzdFaGVjRFlsYUdUalR2WUcxN1JkRDlpdThYRW1lS0stV29SZHds0gGOAUFVX3lxTE9tRWNfdndHS3RqcjFGVVU3WWxGcmZEWWZyWklqSlNnelk0TjBZVmpBMXpUU0VSenQ5WkEyaXUzMW54TjV3Q3VGeDRrUnVSN1dvYXlqTWJLa0NpUllXN2tDNXVnNVNST0VIeWRjMVNzWEp3Q2pseWhHdms3c050aDdVSXRGYXBMaW1EdlltOVE?oc=5"
+        },
+        {
+          "date": "2026-12-26T01:43:56.649Z",
+          "period": "Nov 2026",
+          "value": 55.7,
+          "yoy": null,
+          "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEwyUXZBbGZXUHI4Q24wdGdIeVlFYVB6Q2lNQjAzTlVkUjVQdmdJMHctVl9MTWJSZWtxZEdkeFE5c0NldmZWcmxhM2w5RkFNWHllZ1dqb1dhTTFBU1hGU2dLZzdFaGVjRFlsYUdUalR2WUcxN1JkRDlpdThYRW1lS0stV29SZHds0gGOAUFVX3lxTE9tRWNfdndHS3RqcjFGVVU3WWxGcmZEWWZyWklqSlNnelk0TjBZVmpBMXpUU0VSenQ5WkEyaXUzMW54TjV3Q3VGeDRrUnVSN1dvYXlqTWJLa0NpUllXN2tDNXVnNVNST0VIeWRjMVNzWEp3Q2pseWhHdms3c050aDdVSXRGYXBMaW1EdlltOVE?oc=5"
         }
       ],
       "note": "Gemini (gemini-flash-lite-latest) extracted from news RSS items; confidence: high. Verify source link."
     },
     {
       "metric": "Forex reserves",
-      "value": 725.727,
+      "value": 700.87,
       "unit": "billion USD",
       "period": "Dec 2026",
       "yoy": "",
       "yoyValue": null,
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnZIWEVmaXZCbzF3elowTTJwM1NfTkhMdjFyRTdNZWRpQ25rLWNwZEc3V1JxRFBjck9pSU5ka0R5Y0FTWFlDQmxpWFF4ZW1LU284a3RNanA1QzJjQlJqYUtNWVFUNlU5NDMyUlRza2xZdWVZUTBFZUhkemlFYjVTcGp3X1pWNzVLeEFVY1pJVjBGOHZ5UFNyXzRjTlZJdnYtWjNFNmFUUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWluNnBwbzRiaURXUXZXOVNBYlg0Tm90aGVEX2ZpTGpKYlR2c09GZjV1Um9DTEMtLXdydEUzYjNkMXRVa3J4THBGMnQyaWI3NGJqTWd2RWpLRU4zZEZ0RXp1SVhSWVZLa3BELWxwVFVtOURBNXJkbDhnX2pEaWt0UTlLZDUtaXNNaWItcVJjelRzSTBScG1wbHZRaHdTd3JCQmtBYi1ScHYzWHFTRnROeWI0WVM1cFREU1dTbFlFc0ZaZlhDVlB6eUstcUhkdWw2elhYd9IB2gFBVV95cUxPUExUZkxkalhOQjI3c1JiWHV6VzkwREZqa1pocTNzOEhMMWNhNlhwUDJacWctUTNINFdVbVRTdWxoT3FmTWpFQm51cy1JR3l6eHFJbTlFYVA5N0pGeDNmNGVhdzh1eFBFd25saDAzNWVvaXdmTXhWc3FhekxtaUNnOVhsTHJFZkxIcG9vdE9YN1dvbzB5anFER0ZrUVFOVlNXZUJTZ2l5bnNMQTJ4ZTI1bXVWNW5PUHU5OW03eUI1ODdMRVBBZzQxb0tiaEd1bHo5c0xpTkpZLTNtZw?oc=5",
       "freshness": "Auto-extracted · verify",
       "mode": "auto-extracted · verify",
       "history": [
-        {
-          "date": "2026-12-12T01:43:58.519Z",
-          "period": "Dec 2026",
-          "value": 698.59,
-          "yoy": null,
-          "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2FoQnI0SnBxZGVmWHVIM2RsdVdzM0F4OUNDLVJBVHREbVpJZ1d6Yk9GMHBHUnZkcU00U0JSV3lxWl9tNFBKT0dnSFpubFlvVjdFU3hXRUFyVS11MmVoRGV6YXpiNHpRM2hja21ibWlzbzk1aHM1WFltRkRUdC1hbEtPVVNXbUFCMWhjem96ZXh5VDRaRGp3S2V4LUp0bnYwdmRseXZiSHdKRUh4RFlWOHdhd2hVWk5mVk40cmlqUTg0SXdBTEJSY3ZPa2FRTDdLWUE?oc=5"
-        },
         {
           "date": "2026-12-13T01:44:53.352Z",
           "period": "Dec 2026",
@@ -2511,6 +2511,13 @@
           "value": 725.727,
           "yoy": null,
           "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnZIWEVmaXZCbzF3elowTTJwM1NfTkhMdjFyRTdNZWRpQ25rLWNwZEc3V1JxRFBjck9pSU5ka0R5Y0FTWFlDQmxpWFF4ZW1LU284a3RNanA1QzJjQlJqYUtNWVFUNlU5NDMyUlRza2xZdWVZUTBFZUhkemlFYjVTcGp3X1pWNzVLeEFVY1pJVjBGOHZ5UFNyXzRjTlZJdnYtWjNFNmFUUQ?oc=5"
+        },
+        {
+          "date": "2026-12-26T01:43:56.649Z",
+          "period": "Dec 2026",
+          "value": 700.87,
+          "yoy": null,
+          "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWluNnBwbzRiaURXUXZXOVNBYlg0Tm90aGVEX2ZpTGpKYlR2c09GZjV1Um9DTEMtLXdydEUzYjNkMXRVa3J4THBGMnQyaWI3NGJqTWd2RWpLRU4zZEZ0RXp1SVhSWVZLa3BELWxwVFVtOURBNXJkbDhnX2pEaWt0UTlLZDUtaXNNaWItcVJjelRzSTBScG1wbHZRaHdTd3JCQmtBYi1ScHYzWHFTRnROeWI0WVM1cFREU1dTbFlFc0ZaZlhDVlB6eUstcUhkdWw2elhYd9IB2gFBVV95cUxPUExUZkxkalhOQjI3c1JiWHV6VzkwREZqa1pocTNzOEhMMWNhNlhwUDJacWctUTNINFdVbVRTdWxoT3FmTWpFQm51cy1JR3l6eHFJbTlFYVA5N0pGeDNmNGVhdzh1eFBFd25saDAzNWVvaXdmTXhWc3FhekxtaUNnOVhsTHJFZkxIcG9vdE9YN1dvbzB5anFER0ZrUVFOVlNXZUJTZ2l5bnNMQTJ4ZTI1bXVWNW5PUHU5OW03eUI1ODdMRVBBZzQxb0tiaEd1bHo5c0xpTkpZLTNtZw?oc=5"
         }
       ],
       "note": "Gemini (gemini-flash-lite-latest) extracted from news RSS items; confidence: high. Verify source link."
@@ -5234,26 +5241,15 @@
   ],
   "news": [
     {
-      "publishedAt": "24 Dec 2026",
-      "title": "2026: The year when India's economy had more twists than expected - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYk9sb3I4R0ZsU0hYeDRuVlNxMVJMU25RbkNjX0dLaWQ0WW1qZzVyYzN4a0ljc0NIYWNOWDRKVDZpWnh0d2M4RE5aOUc4WGRlaklPS2hLMXdnQ0lnNE9feXpObVR1NTRrNWV6MmJ3b1RldzV6M2hJcWhpVy1iQ1RvZ3VoV05BN2J3cjRTcUdjRWpmbGJDdENJOUF4M0hLd0JuQmU3aEtMdmlfa0FndlhJTmljNHZ0bXNGWDRJcjFHYlMyVlpZY21ReDFLdEpnc3U0ZVNQbU9jWHlidF85d0NnYmNvRW1nM21GaXJiU3pEOE9ieHZ0TWpnNlAwNGljZjUya09zOS1zYnBnd9IBjwJBVV95cUxQMEJzcWlrUC1VakNyRm5qODNlbHlyeDYzNUhROUxfZmdkN09oZEdlbFZTS0kxa1hHcWZCbVJGSXNpOWFSdW5oVXU2M29QUEZoUDNGUjhRRFlKWV8xR05qQl80UTM2WGNla0c4dEdpc0E1OGlyekJTSGlhTEplUTdocEMyUzJBbHEtX0N6R3piUUUtZGpXdXNUX3d2bjZjY1U2b081N19XTmpwNUtCcVBUWVVaVk5ZMTIzTUo1dV9iSkdmR3RaeFBTV2xiRERZX1B4N0NmT2ZxS0VyS1JZVUNfNV9WU2lQRS1rMUpsalEwTVBMWjhiNnhWV0w3QU9EbE84UTdzcG9zWnJUY0ZIRWww?oc=5",
+      "publishedAt": "25 Dec 2026",
+      "title": "2026 twist: Two numbers nobody saw coming rewrote the India story - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQzRvSElRaGtmMGlDM2lZN3FUZ1BnSGVkX2RZRFZ4VFN5bnF3WDhXX1ZnbG1xM3pKeWRNR2o5TW9xNG1YZVFuMUxCRHZ3RDZHYTlockxxdERzdGJ1ampYcWFEbk1rZ3FpdVh1YkRta0p6WkhHeDJOdHg5XzZZSUZQMmtUSUxMT3FXUWZ3VTlxUjE3MmdPRnhkdDlTcTMyVFpsVHl1YkVuLURNeVpuTTRZT1c1X3Nrd3BYS1hMT0JhcjlIR1hWVUM0VGNrUDhqdk1TZG9feUtxQVNHUXZXNGpWQ2E2VkVEcGNKYnJJT1ZIaUdqOHlRbnF4QTBRV1dEdGNqeHI5R2k1RkZuZ9IBjwJBVV95cUxPYVkwMkFNUm8yb3VIdWo1RHlKeHpWTVl3Mjc4dm9CV0s3dEZZLTlISEowaVpkRGNjOWtrdW15aUViM1FiMk45ZTVpaklXYmlSUWZSWjBvcW9tSDUzWWZKZHpnazA3aW90WDNyNjlOOVlPQ0dzbmJoUUNLaF9TdUpUOGJiQlJaS0t6QTE5WG1YNXFEdnlic0h5Mld6WUFRc00xTUpfZk5XcjdmVlF6N1dUdjZaeVRzNmRXekt6UFJVWkJWNzlqdHpUTkpwSjBFX1BBMHNFaXlrYXlTTUl4Rml5ai1GdDJpU1Z4RGxzSnowX0tSUkZhY0dqZTV3WHZFWVVZV1RDVjE3YWdBMDlGZjFn?oc=5",
       "publisher": "The Economic Times",
       "strategyId": "Unclassified",
       "sentiment": "neutral",
       "confidence": "medium",
-      "summary": "The Economic Times reports that India's economy experienced unexpected twists in 2026.",
-      "freshness": "News RSS · 24 Dec 2026"
-    },
-    {
-      "publishedAt": "24 Dec 2026",
-      "title": "RBI Bulletin: India Economic Growth Resilient at 7.9 Percent Amid Inflation and Rural Headwinds - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaEhiUi1nb3RwZlpjRkVlXzZMZWVqdW5MaEVCWnFRUWxRWXotUU9QckYyclgxLVQwdlV6c1FFWDVZSjdPaTBra0VYdjRkYkl4bWlKbTNGVTgxc05udzNvcjUwVGhNVzJPbzVoenZ2aHZjU0pSUTI2TkpaNVVwZHNkMXA2T0J1aWE3ZTh3TjJ2WU5tNURLYS0zcmFmTUZpSjFXTXpoWmpyVkQzS2dtYjVqTmxXTWZnc05Ndks1MXR3b29ibWhrQXRPT1dzdHNES2N3UndseUhRekNSOGNidDJhUkNhdkhQQXFR0gHuAUFVX3lxTE5PN0JHMW1GTnpyZlZCemg5QkdVYTlGc3FWTXVNcjJpWUU5d1hzSUFvZUJacDNQUHVIVXh3T0NHSENqa0l0UF9MRjNGT0ZwYi1TUVZlSEswcGFMdWo3dC1EeDIyOG9NbTFWWTJQSlFkdXlMb0lOWWd4a20yTGlTUHRWN2I5em05ZFpGRHkyMm0wWnNiYmVkdFFXaVFoZnRvM29CTVh6dWhjOWxBUHVwSkVLRTFpMmV6RkxSYW4tdTFGZzZfc3pYUnhSX2h0Tmdja2dhT25xV2liRzl1T3hHOFU2TFNJNEdzRkRBOF9KWnc?oc=5",
-      "publisher": "CNBC TV18",
-      "strategyId": 17,
-      "sentiment": "positive",
-      "confidence": "high",
-      "summary": "RBI Bulletin notes India's economic growth remains resilient at 7.9 percent despite inflation and rural headwinds.",
-      "freshness": "News RSS · 24 Dec 2026"
+      "summary": "Unexpected numbers in 2026 rewrote the India economic story.",
+      "freshness": "News RSS · 25 Dec 2026"
     },
     {
       "publishedAt": "24 Dec 2026",
@@ -5263,7 +5259,18 @@
       "strategyId": "Unclassified",
       "sentiment": "neutral",
       "confidence": "medium",
-      "summary": "Firstpost examines India's growth story, pressure points, and numbers for the year 2026.",
+      "summary": "An overview of India's growth story, pressure points, and numbers for 2026.",
+      "freshness": "News RSS · 24 Dec 2026"
+    },
+    {
+      "publishedAt": "24 Dec 2026",
+      "title": "RBI Bulletin: India Economic Growth Resilient at 7.9 Percent Amid Inflation and Rural Headwinds - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaEhiUi1nb3RwZlpjRkVlXzZMZWVqdW5MaEVCWnFRUWxRWXotUU9QckYyclgxLVQwdlV6c1FFWDVZSjdPaTBra0VYdjRkYkl4bWlKbTNGVTgxc05udzNvcjUwVGhNVzJPbzVoenZ2aHZjU0pSUTI2TkpaNVVwZHNkMXA2T0J1aWE3ZTh3TjJ2WU5tNURLYS0zcmFmTUZpSjFXTXpoWmpyVkQzS2dtYjVqTmxXTWZnc05Ndks1MXR3b29ibWhrQXRPT1dzdHNES2N3UndseUhRekNSOGNidDJhUkNhdkhQQXFR0gHuAUFVX3lxTE5PN0JHMW1GTnpyZlZCemg5QkdVYTlGc3FWTXVNcjJpWUU5d1hzSUFvZUJacDNQUHVIVXh3T0NHSENqa0l0UF9MRjNGT0ZwYi1TUVZlSEswcGFMdWo3dC1EeDIyOG9NbTFWWTJQSlFkdXlMb0lOWWd4a20yTGlTUHRWN2I5em05ZFpGRHkyMm0wWnNiYmVkdFFXaVFoZnRvM29CTVh6dWhjOWxBUHVwSkVLRTFpMmV6RkxSYW4tdTFGZzZfc3pYUnhSX2h0Tmdja2dhT25xV2liRzl1T3hHOFU2TFNJNEdzRkRBOF9KWnc?oc=5",
+      "publisher": "CNBC TV18",
+      "strategyId": "Unclassified",
+      "sentiment": "positive",
+      "confidence": "high",
+      "summary": "RBI bulletin reports India's economic growth is resilient at 7.9 percent amid inflation and headwinds.",
       "freshness": "News RSS · 24 Dec 2026"
     },
     {
@@ -5272,10 +5279,21 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa2VLay02a3U1UnFDWmZpbUw3TGlYSU5ydGtDWW5kT0NrbVVDVzU0MXVENG9fYlNXaVFMT1lfYjdFbnpZRkhqcS0tTkNkbUFGazktNnpIa0pZa0hxaUZnOTZpWHE5VEJhVnRic0xZU2Rvd2FrS1RoQXd0ckl0U0xieUZyeHlmRWZCcjNsTTNsazZ2QzlRUnNLcmYteC1oMUE?oc=5",
       "publisher": "McKinsey & Company",
       "strategyId": "Unclassified",
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "confidence": "medium",
-      "summary": "McKinsey's Southeast Asia quarterly review highlights a stronger growth pulse with an uneven recovery.",
+      "summary": "Southeast Asia quarterly review highlights a stronger growth pulse and uneven recovery.",
       "freshness": "News RSS · 15 Dec 2026"
+    },
+    {
+      "publishedAt": "3 Dec 2026",
+      "title": "India's investment momentum strengthens, but economists warn of second half slowdown - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcWFfVWhGbUdaTW9yZGg4R0lZaWZtN0lqYk5CRHJVTWx0RVY4XzN2Qm13QWZybjVqT09BNGpkeEhvMS1jX2Nqb3hYU25WTEVETmt3SlNvdk0wRzVsNEJwX2Q2Q1pWYXM0UWtqLUdzYlFVbjgxeVg0ZW9iZDhuT3NOUUpWYjJxTDVwZnRhQjFwRFd0enBtYXlWWHIzcjlMUnUtRXhhWUdtZmdBQTVEVDlkWktmRjVlQ0hYTFMwbzdDeXZQckZ1Y1JVckVNZ05OMHA0aXI5SEVsVmdISXZpZ0530gHkAUFVX3lxTE04WlJLSXIwaGlYdFU2UGNvM3BJTVVGRzdGdjBSbnp1UVdhQ0VabEs4QXQxMEhHc3VpQ1lqZVBvMkkzUkIxVzBqUzdoRnI1MXNjQkhxdGtsMGxtWkJvZVVMTUZ5R213b3AtOFBmM0dBdDU4bVVYYnFUdnVQRUNrbUl3Vm1YcV9RUGVZR3k0RXE2VG5tQXhSVHVwOERGUmlHa2pjRUNpb3V3YVN6MVpyaTZrMUJkVHh2S1lrWkdXcHdNdnNjV2N0M0sxTTVxRXQyekV0TEIwN3ZOZzBhdEJ0ek53eGcyUQ?oc=5",
+      "publisher": "cfo.economictimes.indiatimes.com",
+      "strategyId": 5,
+      "sentiment": "neutral",
+      "confidence": "high",
+      "summary": "India's investment momentum strengthens, but economists warn of a second half slowdown.",
+      "freshness": "News RSS · 3 Dec 2026"
     },
     {
       "publishedAt": "18 Dec 2026",
@@ -5285,29 +5303,29 @@
       "strategyId": "Unclassified",
       "sentiment": "neutral",
       "confidence": "medium",
-      "summary": "BusinessLine outlines five big wins and five challenges shaping India's economic growth outlook in 2026.",
+      "summary": "Five big wins and five challenges shape India's economic growth outlook in 2026.",
       "freshness": "News RSS · 18 Dec 2026"
-    },
-    {
-      "publishedAt": "3 Dec 2026",
-      "title": "India's investment momentum strengthens, but economists warn of second half slowdown - cfo.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcWFfVWhGbUdaTW9yZGg4R0lZaWZtN0lqYk5CRHJVTWx0RVY4XzN2Qm13QWZybjVqT09BNGpkeEhvMS1jX2Nqb3hYU25WTEVETmt3SlNvdk0wRzVsNEJwX2Q2Q1pWYXM0UWtqLUdzYlFVbjgxeVg0ZW9iZDhuT3NOUUpWYjJxTDVwZnRhQjFwRFd0enBtYXlWWHIzcjlMUnUtRXhhWUdtZmdBQTVEVDlkWktmRjVlQ0hYTFMwbzdDeXZQckZ1Y1JVckVNZ05OMHA0aXI5SEVsVmdISXZpZ0530gHkAUFVX3lxTE04WlJLSXIwaGlYdFU2UGNvM3BJTVVGRzdGdjBSbnp1UVdhQ0VabEs4QXQxMEhHc3VpQ1lqZVBvMkkzUkIxVzBqUzdoRnI1MXNjQkhxdGtsMGxtWkJvZVVMTUZ5R213b3AtOFBmM0dBdDU4bVVYYnFUdnVQRUNrbUl3Vm1YcV9RUGVZR3k0RXE2VG5tQXhSVHVwOERGUmlHa2pjRUNpb3V3YVN6MVpyaTZrMUJkVHh2S1lrWkdXcHdNdnNjV2N0M0sxTTVxRXQyekV0TEIwN3ZOZzBhdEJ0ek53eGcyUQ?oc=5",
-      "publisher": "cfo.economictimes.indiatimes.com",
-      "strategyId": 5,
-      "sentiment": "neutral",
-      "confidence": "medium",
-      "summary": "Economists warn of a second-half slowdown even as India's investment momentum strengthens.",
-      "freshness": "News RSS · 3 Dec 2026"
     },
     {
       "publishedAt": "24 Dec 2026",
       "title": "How India sailed through the Iran war, oil prices and global trade tensions to clock 8% growth - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNDA3SXcxVXh5QnVLeGxRd3NYOXJmT2xqNXQ5bmJ0Uzc5TXNjTnYyOEtPQjVsRzlIeDZNcXQ5cGNlbDV0X2pVbWlHQTRIQXpEUW1fSi02cy1aRmdNRm9OcHduUkdmYVNjbkdFeTZFZ195QVl6TVdCT01BZlFoUXBKU1M4bnF3NXo4ZFdOcF9wM0NmNi1tWlkxUW9iTU9DRzc4UVc3U01oYUh5ZGNVN1JmR0ZpdnR0UXpGOFRZYU9sQWk5d9IBwgFBVV95cUxQNDA3SXcxVXh5QnVLeGxRd3NYOXJmT2xqNXQ5bmJ0Uzc5TXNjTnYyOEtPQjVsRzlIeDZNcXQ5cGNlbDV0X2pVbWlHQTRIQXpEUW1fSi02cy1aRmdNRm9OcHduUkdmYVNjbkdFeTZFZ195QVl6TVdCT01BZlFoUXBKU1M4bnF3NXo4ZFdOcF9wM0NmNi1tWlkxUW9iTU9DRzc4UVc3U01oYUh5ZGNVN1JmR0ZpdnR0UXpGOFRZYU9sQWk5dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY1dIRDR2RTBOVG5BbDRBS3dqSkR1QTJLeDVmQkZvNEFkc1BMNmFaZUZ0NU5QcVVvOVViUDd2bnRaTUlBbzdoTV8zdWp3a05CbnpmeFNub0hVY0ROYnlWdWZtUVhWeFFUS2UtLVQ0R09neUlZWEJzSm5xM1Z6Zi1DLTJNNkRyeTI2SkJjZ2F5TWNxa1RMNExrTUZmUUdfWHdkR3ZjWkhCak5JQlVsNjc2TEpMYmtFelRtOFRQSNIBwgFBVV95cUxQNDA3SXcxVXh5QnVLeGxRd3NYOXJmT2xqNXQ5bmJ0Uzc5TXNjTnYyOEtPQjVsRzlIeDZNcXQ5cGNlbDV0X2pVbWlHQTRIQXpEUW1fSi02cy1aRmdNRm9OcHduUkdmYVNjbkdFeTZFZ195QVl6TVdCT01BZlFoUXBKU1M4bnF3NXo4ZFdOcF9wM0NmNi1tWlkxUW9iTU9DRzc4UVc3U01oYUh5ZGNVN1JmR0ZpdnR0UXpGOFRZYU9sQWk5dw?oc=5",
       "publisher": "Firstpost",
-      "strategyId": "Unclassified",
+      "strategyId": 3,
       "sentiment": "positive",
       "confidence": "high",
-      "summary": "Firstpost explains how India achieved 8% growth despite the Iran war, oil prices, and trade tensions.",
+      "summary": "India achieved 8 percent growth despite Iran war, oil prices, and global trade tensions.",
+      "freshness": "News RSS · 24 Dec 2026"
+    },
+    {
+      "publishedAt": "24 Dec 2026",
+      "title": "2026: The year when India's economy had more twists than expected - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYk9sb3I4R0ZsU0hYeDRuVlNxMVJMU25RbkNjX0dLaWQ0WW1qZzVyYzN4a0ljc0NIYWNOWDRKVDZpWnh0d2M4RE5aOUc4WGRlaklPS2hLMXdnQ0lnNE9feXpObVR1NTRrNWV6MmJ3b1RldzV6M2hJcWhpVy1iQ1RvZ3VoV05BN2J3cjRTcUdjRWpmbGJDdENJOUF4M0hLd0JuQmU3aEtMdmlfa0FndlhJTmljNHZ0bXNGWDRJcjFHYlMyVlpZY21ReDFLdEpnc3U0ZVNQbU9jWHlidF85d0NnYmNvRW1nM21GaXJiU3pEOE9ieHZ0TWpnNlAwNGljZjUya09zOS1zYnBnd9IBjwJBVV95cUxQMEJzcWlrUC1VakNyRm5qODNlbHlyeDYzNUhROUxfZmdkN09oZEdlbFZTS0kxa1hHcWZCbVJGSXNpOWFSdW5oVXU2M29QUEZoUDNGUjhRRFlKWV8xR05qQl80UTM2WGNla0c4dEdpc0E1OGlyekJTSGlhTEplUTdocEMyUzJBbHEtX0N6R3piUUUtZGpXdXNUX3d2bjZjY1U2b081N19XTmpwNUtCcVBUWVVaVk5ZMTIzTUo1dV9iSkdmR3RaeFBTV2xiRERZX1B4N0NmT2ZxS0VyS1JZVUNfNV9WU2lQRS1rMUpsalEwTVBMWjhiNnhWV0w3QU9EbE84UTdzcG9zWnJUY0ZIRWww?oc=5",
+      "publisher": "The Economic Times",
+      "strategyId": "Unclassified",
+      "sentiment": "neutral",
+      "confidence": "medium",
+      "summary": "The year 2026 brought more economic twists than expected for India.",
       "freshness": "News RSS · 24 Dec 2026"
     },
     {
@@ -5318,7 +5336,7 @@
       "strategyId": 3,
       "sentiment": "positive",
       "confidence": "high",
-      "summary": "Industry and exports powered 7.9% GDP growth in Q2, beating expectations again according to Business Standard.",
+      "summary": "Industry and exports powered 7.9 percent GDP growth in Q2, beating expectations.",
       "freshness": "News RSS · 30 Nov 2026"
     },
     {
@@ -5326,10 +5344,10 @@
       "title": "India's GDP growth to moderate to 7.3% in FY27 as rising costs, weak monsoon weigh: Crisil - ANI News",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbVdwajctbWJjYXBmMkhwNmhMenlkQkpZSVByeUFaMkE0V05MeWpxNlBKYjkwanhubVBXZ3R2WVZyRXItOS1WRGJkdFVmVXg0T2Q4aFBzTjNuWk44OEkzYnpCUVBZSVRYRkFFSTVJdmZyRnFZdFFHaTAzYVJqSEV1RGRPTHZKSS12NVhIUU5XTVNob0duSjdCVzNrX3dYN3JtQzlYNzQ1UlgzWVpwUThCQmZsQlVrMHRVeVB5SC1lQ0YwUFhnMGZWS3BQZXJWR3RoUWc4?oc=5",
       "publisher": "ANI News",
-      "strategyId": 17,
+      "strategyId": "Unclassified",
       "sentiment": "negative",
       "confidence": "high",
-      "summary": "Crisil forecasts India's GDP growth to moderate to 7.3% in FY27 due to rising costs and weak monsoon.",
+      "summary": "Crisil forecasts India's GDP growth to moderate to 7.3 percent in FY27 due to rising costs and weak monsoon.",
       "freshness": "News RSS · 1 Dec 2026"
     },
     {
@@ -5339,8 +5357,8 @@
       "publisher": "Press Information Bureau",
       "strategyId": "Unclassified",
       "sentiment": "neutral",
-      "confidence": "high",
-      "summary": "The Press Information Bureau released the Economic Survey for 2025-26.",
+      "confidence": "low",
+      "summary": "The Economic Survey 2025-26 was published by the Press Information Bureau.",
       "freshness": "News RSS · 30 Jan 2026"
     },
     {
@@ -5349,21 +5367,10 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdXVab1k1UzVIZ0tCVTJFRHdQVVctOHJOZ1otWlVmbVpWU2xVTXJHV1BBNkppejJlMV9mMTE4V0NsVXh0V1NWbmo1R0xoRUcwczBlVDlTOUVoRkVHSUdub2loc014QmJTTDlUU2dXMU0zcGF2TnRZTVNnYmtxS2J0UWxXY2pJMGdNMzVZTTJ6WmdkU1Z6X3VtRVlOci1SVk9LU3NEUURDQXhnRnk4YjBkdFg4OWxZUVhmOUEyODBQMkI1U2hUS1ZTNHpydTZYVU0?oc=5",
       "publisher": "Fibre2Fashion",
       "strategyId": "Unclassified",
-      "sentiment": "positive",
-      "confidence": "high",
-      "summary": "Economic Review estimates India's Q2 FY27 GDP growth at 7.35%.",
-      "freshness": "News RSS · 31 Oct 2026"
-    },
-    {
-      "publishedAt": "3 Dec 2026",
-      "title": "India GDP outlook: Global brokerages estimate strong FY27, but questions are on momentum - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbHh5OU5DWXdCRzNMQWlOZTJqeDZNaE9NaFJrclgtaXAwSkZGdXlnbkxCd29FTERtXzlfRzZONVFUbTEwQ3FWZjVBRkVMNTI2eHplMlZQdTV4OThQWGh5MkVfMHpDYWhHZnNkVV83OTdmLTVkTVJENnVzcjhkd3g1dXJzdlJqbjBqUXk3R3lLZHlqR0tiS2x6aXdsTldxZzFidzBVZGVpbG1tZm84TGZCRUg4dXFaWWxiWV9rb3E5Y0pJOHpUVVgyQnduOUVpWWFXTUNfNlhOXy1zVVJRamfSAeMBQVVfeXFMT0lRRjlNb2c1MV9qYmFOV0xEUERmT09VaU1PQWN1M2xBcUFZbi1fNmU3Q01DNjNZYms2N2ZJUHRvcWFrV2lBZkV1Nk9kSFNvSF8zYzVGWVNBZWF2ZDdCYy1XNjhxSEpPejMxM3FnZGVDQWlrV3VRZk9LZm0wTkZSbGxfd0pxTFNIRm9NRDJqV2NyeFdUMmp4b2xxbFZBeVFfZDVYcEw4VEhlYVBmWEhObnV3YzgzZWlocXJpRU1mQ3lILUlMRXdjTVhITjdpSWRoSXVzSlNpLTNkaXI4ekZmbUVSTXM?oc=5",
-      "publisher": "Moneycontrol.com",
-      "strategyId": "Unclassified",
       "sentiment": "neutral",
-      "confidence": "medium",
-      "summary": "Moneycontrol reports global brokerages expect strong FY27 GDP, though momentum questions remain.",
-      "freshness": "News RSS · 3 Dec 2026"
+      "confidence": "high",
+      "summary": "India's GDP growth is estimated at 7.35 percent in Q2 FY27 according to economic review.",
+      "freshness": "News RSS · 31 Oct 2026"
     },
     {
       "publishedAt": "8 Dec 2026",
@@ -5373,29 +5380,29 @@
       "strategyId": "Unclassified",
       "sentiment": "positive",
       "confidence": "high",
-      "summary": "S&P raises India's GDP forecast to 7.2% as the economy is set to grow faster.",
+      "summary": "S&P raises India's GDP forecast to 7.2 percent as the economy is set to grow faster.",
       "freshness": "News RSS · 8 Dec 2026"
     },
     {
-      "publishedAt": "28 Aug 2026",
-      "title": "India’s Q1FY27 growth seen resilient at 7-7.7%, but inflation, rate risks cloud H2 outlook - Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSTVOWkRyMFFtd2xrQzhYR0lGZE5IWXdCM2g0VFgwbzlNNjZGWXdqREk1NlBnbWJlNVN0ZHhTWkRIeWpUQmU3NkJSRjl6alRIem45TElWVU1iUk9wQ1QzZkVHYXZ3ZGV6YlZlemwwekh2bG90NHdBdnQ5VkNtN0hRaHc3TC00VFNRV3Nia09JdEFNemFPS2xLcFYydjdYdW1BbDNkbVJiVmxiTlVhUW9ZWVZJbDBPbVl6QVpnZmFrdlRFRXlxZTIteNIB1gFBVV95cUxOSHZsQTdlQ0pxWjdqMDV4NVBDUlphN1BkUWNuc3VvTzMwUmhiaTNWTGxPdUNKYlJJcXZuSUNYM3ZpeGZlcG1KXzFRQjZNWlRhU0xHajJ4aEFFR1dwMVRiVDM2UjBGbm1KYjlqMGZUZUhCOVduUk43NDdqTEozNWkzUHBMUXlDbjM5cHQ1azF3eE05ZEs4eWZaTnp6TDZaT040WC1VQjEwX01Pc3ZITDNMck9QOTNCREZXUGR2UXBfcE9ycTAzV1NGVWVfSGhXRkRMR0JENTVR?oc=5",
-      "publisher": "Fortune India",
-      "strategyId": 17,
-      "sentiment": "neutral",
-      "confidence": "medium",
-      "summary": "Fortune India reports Q1FY27 growth is resilient at 7-7.7%, though inflation and rate risks cloud H2.",
-      "freshness": "News RSS · 28 Aug 2026"
+      "publishedAt": "29 Jan 2026",
+      "title": "INDIA’S GDP GROWTH FOR FY26 IS ESTIMATED AT 7.4 PER CENT DRIVEN BY THE DOUBLE ENGINE OF CONSUMPTION AND INVESTMENT - Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CWTd0TUk4dE10bk1WUHVBcFc3eXZPVkJwQ2dCRndwSzQwUl8xQ2RqdDJwUlE4N1NaSnA5X1NnLWdCd1RDZFNBWGxzLU5aRFRHTWNvejBNVnhzZndDU0hfSFpfamhETEhB?oc=5",
+      "publisher": "Press Information Bureau",
+      "strategyId": 5,
+      "sentiment": "positive",
+      "confidence": "high",
+      "summary": "FY26 GDP growth estimated at 7.4 percent driven by consumption and investment.",
+      "freshness": "News RSS · 29 Jan 2026"
     },
     {
       "publishedAt": "1 Dec 2026",
       "title": "India’s GDP growth to average 7.3% in H2 FY27 as 7.9% Q2 expansion gets boost from investments and exports - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZnZjcGZGWWlqSlFVdFNMLXVnbm8xaTFyb0lVYUFIdUN2eDhTdXJad1hTTURGdm5EMENwc2F6RTlkMmFvTTZVcHNRSzhkN2dqcFMwcU9mZV9XMmJ5T290MHRLdlZCUUFkODFHa25VRUVNTkt1UWJyQXhaQTc0b0hTc25BTUEyNXp2RVVhX1I1WVoyMUVvbGtZeUxZVTdfNGJrSUJTc0RxRVhCcGJEcGkzTXI5cHNneWxwYUpTLW1zTlN6UEhXemVmZXgzUEhaVUxBZmtJYkFkdk5ZcmtuU3ZudnE3dDFjeXlzYjN1X1NHaFJiZTdDOFE4WFBRSV95Q3dURWpsOUNIMHNaUHVDdVNDckJLVkhzeWo2amtwcm1qaTHSAaYCQVVfeXFMT0ptelRNUEFfYnA5VWIxSWFVT3BwQWNUbGViV0ZidFg4MDZIVW80bmRwYWhRWndLRTlVS1pVdGtRRWt0YU1VRW5SVjRRNVVLNk1lR2lpSFZrek92RWdQdDRIQ2M4SUlhbGNyamhSZHh0SlBsZUNoWXFDWFd6Ylphak9kdDJRWnpDVlhvZU92NFZtRDZBNU43N3lqZTZiSUxHb0k4XzVDMktRcldtd0lpOGhjMC1IejlaaHRGeEJtdnVHMXVKYXpGNFEtNm4xWTQ2NEZkUi1iVGVjRXljMnE0ZmdIcnlWOWthcl9xREl4UU4zanB6RlAzUkNjSFVPMnVWd1FyZWNJaGJDV0loend0c3kyREZSckF2VUlxLTZwdlBDZncwWDNR?oc=5",
       "publisher": "The Economic Times",
-      "strategyId": 5,
+      "strategyId": 3,
       "sentiment": "positive",
       "confidence": "high",
-      "summary": "The Economic Times reports investments and exports boosted Q2 expansion to 7.9%, with H2 averaging 7.3%.",
+      "summary": "India's GDP growth to average 7.3 percent in H2 FY27 driven by investments and exports.",
       "freshness": "News RSS · 1 Dec 2026"
     }
   ],
