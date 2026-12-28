@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T10:30:36.913Z",
+  "generatedAt": "2026-12-28T21:45:09.575Z",
   "appName": "BHARAT 2047 · Mission Control",
   "sourceStatus": {
-    "updatedAt": "2026-12-28T10:30:36.914Z",
+    "updatedAt": "2026-12-28T21:45:09.576Z",
     "staleCount": 0,
     "dataCount": 53
   },
@@ -17,7 +17,7 @@
     "yearsVs2047": -9,
     "status": "behind",
     "deadlineIso": "2047-01-01T00:00:00+05:30",
-    "daysToDeadline": 7309,
+    "daysToDeadline": 7308,
     "missionScore": 54.52414383032677,
     "realGrowth": 7.8,
     "inflation": 2,
@@ -2654,7 +2654,7 @@
       "symbol": "CURRENCY:USDINR",
       "company": "USD / INR",
       "kind": "currency",
-      "price": 93.57725,
+      "price": 93.48875000000001,
       "changePct": null,
       "marketCap": null,
       "freshness": "Live · GOOGLEFINANCE",
@@ -2696,7 +2696,7 @@
       "kind": "company",
       "price": 857.55,
       "changePct": -0.26,
-      "marketCap": 1238729816154425.2,
+      "marketCap": 13327440942098.666,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2706,7 +2706,7 @@
       "kind": "company",
       "price": 2492.4,
       "changePct": 0.71,
-      "marketCap": 9017719685471,
+      "marketCap": 8961698490790,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2716,7 +2716,7 @@
       "kind": "company",
       "price": 1646,
       "changePct": 0.98,
-      "marketCap": 1107108004883796.6,
+      "marketCap": 11798185247573.65,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2726,7 +2726,7 @@
       "kind": "company",
       "price": 1946.4,
       "changePct": 0.33,
-      "marketCap": 12144230117927,
+      "marketCap": 11642710533000,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2736,7 +2736,7 @@
       "kind": "company",
       "price": 1093.3,
       "changePct": 0.9,
-      "marketCap": 414414869556413.06,
+      "marketCap": 4378572073850.013,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2746,7 +2746,7 @@
       "kind": "company",
       "price": 1101.8,
       "changePct": 0.9,
-      "marketCap": 10170461734921,
+      "marketCap": 10153678700000,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2756,7 +2756,7 @@
       "kind": "company",
       "price": 297.2,
       "changePct": 0.24,
-      "marketCap": 3724798836990,
+      "marketCap": 3704297920000,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2766,7 +2766,7 @@
       "kind": "company",
       "price": 4220,
       "changePct": 0,
-      "marketCap": 5806365520000,
+      "marketCap": 5812477686111,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2776,7 +2776,7 @@
       "kind": "company",
       "price": 2149,
       "changePct": 1.13,
-      "marketCap": 5049271059000,
+      "marketCap": 5037620445000,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     }
@@ -5479,7 +5479,7 @@
     }
   ],
   "weekOnWeek": {
-    "referenceCapturedAt": "2026-12-21T01:44:56.174Z",
+    "referenceCapturedAt": "2026-12-22T01:45:13.307Z",
     "gdpDeltaT": 0,
     "missionScoreDelta": 0
   }
