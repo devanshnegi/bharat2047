@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T13:16:53.775Z",
+  "generatedAt": "2026-12-30T20:57:22.125Z",
   "appName": "BHARAT 2047 · Mission Control",
   "sourceStatus": {
-    "updatedAt": "2026-12-30T13:16:53.775Z",
+    "updatedAt": "2026-12-30T20:57:22.125Z",
     "staleCount": 0,
     "dataCount": 53
   },
@@ -17,7 +17,7 @@
     "yearsVs2047": -9,
     "status": "behind",
     "deadlineIso": "2047-01-01T00:00:00+05:30",
-    "daysToDeadline": 7307,
+    "daysToDeadline": 7306,
     "missionScore": 54.52414383032677,
     "realGrowth": 7.8,
     "inflation": 2,
@@ -2655,7 +2655,7 @@
       "symbol": "CURRENCY:USDINR",
       "company": "USD / INR",
       "kind": "currency",
-      "price": 93.72675000000001,
+      "price": 93.73875000000001,
       "changePct": null,
       "marketCap": null,
       "freshness": "Live · GOOGLEFINANCE",
@@ -2697,7 +2697,7 @@
       "kind": "company",
       "price": 831.8,
       "changePct": -2.23,
-      "marketCap": 598207716341303.2,
+      "marketCap": 12876759869930.514,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2717,7 +2717,7 @@
       "kind": "company",
       "price": 1612,
       "changePct": -1.83,
-      "marketCap": 1075336597848606.6,
+      "marketCap": 11755115172447.834,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2727,7 +2727,7 @@
       "kind": "company",
       "price": 1957,
       "changePct": 0.15,
-      "marketCap": 12210366853000,
+      "marketCap": 12210357068000,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
@@ -2737,7 +2737,7 @@
       "kind": "company",
       "price": 1088,
       "changePct": -0.05,
-      "marketCap": 422224518969357.06,
+      "marketCap": 4422503621623.711,
       "freshness": "Live · GOOGLEFINANCE",
       "note": "GOOGLEFINANCE formula; availability varies by ticker/exchange"
     },
