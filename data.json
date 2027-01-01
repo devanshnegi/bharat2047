@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T10:24:55.756Z",
+  "generatedAt": "2027-01-01T19:09:57.743Z",
   "appName": "BHARAT 2047 · Mission Control",
   "sourceStatus": {
-    "updatedAt": "2027-01-01T10:24:55.757Z",
+    "updatedAt": "2027-01-01T19:09:57.743Z",
     "staleCount": 0,
     "dataCount": 53
   },
@@ -17,7 +17,7 @@
     "yearsVs2047": -24,
     "status": "behind",
     "deadlineIso": "2047-01-01T00:00:00+05:30",
-    "daysToDeadline": 7305,
+    "daysToDeadline": 7304,
     "missionScore": 54.746100428976824,
     "realGrowth": 7,
     "inflation": 5,
@@ -5490,7 +5490,7 @@
     }
   ],
   "weekOnWeek": {
-    "referenceCapturedAt": "2026-12-25T01:44:47.737Z",
+    "referenceCapturedAt": "2026-12-26T01:44:56.035Z",
     "gdpDeltaT": 0.15124300000000002,
     "missionScoreDelta": 0.22195659865005268
   }
